@@ -23,7 +23,7 @@
 ### Menghitung luas dan keliling lingkaran
 
 1. mulai
-2. inputkan nilai jari jari lingkaran
+2. inputkan angka sebagai jari jari lingkaran
 3. jika nilai jari jari kelipatan 7 maka gunakan 22 per 7 untuk nilai pi
 4. jika tidak maka gunakan 3.14 untuk nilai pi
 5. hitung luas dengan rumus pi dikali jari jari dikali jari jari
