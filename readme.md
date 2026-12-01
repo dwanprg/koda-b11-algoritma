@@ -28,6 +28,21 @@ s-->p-->p2-->p3-->p4-->s2
 
 ```
 
+3. **Pseudo-code**
+
+```sh
+DECLARE a : STRING
+DECLARE b : STRING
+DECLARE c : STRING
+
+    c <- a
+    a <- b
+    b <- c
+    OUTPUT "Gelas a setelah ditukar: ", a
+    OUTPUT "Gelas b setelah ditukar: ", b
+
+```
+---
 
 ### Menentukan bilangan ganjil atau genap
 
@@ -62,14 +77,15 @@ p --tidak-->o --> s2
 3. **Pseudocode**
 
 ```sh
-DECLARE Angka : INTEGER
-    INPUT Angka
-    IF Angka MOD 2 = 0 THEN
+DECLARE angka : INTEGER
+    INPUT angka
+    IF angka MOD 2 = 0 THEN
         OUTPUT "Angka adalah genap"
     ELSE
         OUTPUT "Angka adalah ganjil"
     ENDIF
 ```
+---
 
 ### Menghitung luas dan keliling lingkaran
 
