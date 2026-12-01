@@ -119,16 +119,16 @@ o2-->s2
 DECLARE r : INTEGER
 DECLARE luas : REAL
 DECLARE keliling : REAL  
-DECLARE PHI : REAL
+DECLARE phi : REAL
 
     INPUT r
     IF r MOD 7 = 0 THEN
-        PHI <- 3.14
+        phi <- 3.14
     ELSE
-        PHI <- 22 / 7
+        phi <- 22 / 7
     ENDIF
-        luas <- PHI * r * r
-        keliling <- 2 * PHI * r
+        luas <- phi * r * r
+        keliling <- 2 * phi * r
         OUTPUT luas
         OUTPUT keliling
 ```
