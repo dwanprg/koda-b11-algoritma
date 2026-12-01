@@ -32,7 +32,7 @@ i@{ shape: lean-r, label: "angka" }
 p@{ shape: diamond, label: "angka % 2 = 0" }
 o@{ shape: lean-r, label: "ganjil" }
 o2@{ shape: lean-r, label: "genap" }
-s2@{ shape: dbl-circ, label: "stop" }
+s2@{ shape: framed-circle, label: "stop" }
 
 s --> i --> p
 p --ya-->o2 --> s2
