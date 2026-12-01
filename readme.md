@@ -59,6 +59,18 @@ p --tidak-->o --> s2
 
 ```
 
+3. **Pseudocode**
+
+```sh
+DECLARE Angka : INTEGER
+    INPUT Angka
+    IF (Angka MOD 2) = 0 THEN
+        OUTPUT "Angka adalah genap"
+    ELSE
+        OUTPUT "Angka adalah ganjil"
+    ENDIF
+```
+
 ### Menghitung luas dan keliling lingkaran
 
 1. **Deskriptif**
