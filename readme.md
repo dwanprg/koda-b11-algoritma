@@ -17,12 +17,13 @@
 flowchart LR
 
 s@{ shape: sm-circ, label: "start"}
-p@{ shape: hex, label: "gelas kosong"}
-p2@{ shape: rect, label: "teh ke gelas kosong" }
-p3@{ shape: rect, label: "kopi ke gelas teh" }
+p@{ shape: hex, label: "gelas C"}
+p2@{ shape: rect, label: "A ke C" }
+p3@{ shape: rect, label: "B ke A" }
+p4@{ shape: rect, label: "C ke gelas B" }
 s2@{ shape: framed-circle, label: "stop" }
 
-s-->p-->p2-->p3-->s2
+s-->p-->p2-->p3-->p4-->s2
 
 
 ```
