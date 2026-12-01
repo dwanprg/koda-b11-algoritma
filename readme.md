@@ -112,3 +112,27 @@ o1-->o2
 o2-->s2
 
 ```
+
+3. **Pseudocode**
+
+```sh
+DECLARE r : INTEGER
+DECLARE LUAS : REAL
+DECLARE KELILING : REAL  
+DECLARE PHI : REAL
+
+    INPUT r
+    IF r MOD 2 = 0 THEN
+        PHI <- 3.14
+        luas <- PHI * r * r
+        keliling <- 2 * PHI * r
+        OUTPUT luas
+        OUTPUT keliling
+    ELSE
+        PHI <- 22 / 7
+        luas <- PHI * r * r
+        keliling <- 2 * PHI * r
+        OUTPUT luas
+        OUTPUT keliling
+    ENDIF
+```
