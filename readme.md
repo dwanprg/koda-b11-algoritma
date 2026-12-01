@@ -12,13 +12,33 @@
 
 ### Menentukan bilangan ganjil atau genap
 
-1. Mulai.
-2. siapkan angka yang ingin ditentukan misalnya angka 1-10.
-3. lakukanlah operasi pembagian angka dibagi dengan 2
-4. jika hasil dari pembagian tersebut bulat maka itu genap
-5. jika hasil dari pembagian tersebut tidak bulat maka itu ganjil
-6. angka sudah berhasil ditentukan
-7. selesai
+1. **Deskriptif**
+    1. Mulai.
+    2. siapkan angka yang ingin ditentukan misalnya angka 1-10.
+    3. lakukanlah operasi pembagian angka dibagi dengan 2
+    4. jika hasil dari pembagian tersebut bulat maka itu genap
+    5. jika hasil dari pembagian tersebut tidak bulat maka itu ganjil
+    6. angka sudah berhasil ditentukan
+    7. selesai
+
+2. **Flowchart**
+
+```mermaid
+
+flowchart LR
+
+s@{ shape: sm-circ, label: "start"}
+i@{ shape: lean-r, label: "angka" }
+p@{ shape: diamond, label: "angka % 2 = 0" }
+o@{ shape: lean-r, label: "ganjil" }
+o2@{ shape: lean-r, label: "genap" }
+s2@{ shape: framed-circle, label: "stop" }
+
+s --> i --> p
+p -->|ya| o2 --> s2
+p -->|tidak| o --> s2
+
+```
 
 ### Menghitung luas dan keliling lingkaran
 
