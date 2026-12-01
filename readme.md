@@ -19,3 +19,14 @@
 5. jika hasil dari pembagian tersebut tidak bulat maka itu ganjil
 6. angka sudah berhasil ditentukan
 7. selesai
+
+### Menghitung luas dan keliling lingkaran
+
+1. mulai
+2. inputkan nilai jari jari lingkaran
+3. tentukan ingin menggunakan 22/7 atau 3.14 untuk pi
+4. hitung luas dengan rumus pi * r * r
+5. hitung keliling dengan rumus 2 * pi * r
+6. tampilkan hasil dari perhitungan luas
+7. tampilkan hasil dari perhitungan keliling
+8. selesai
