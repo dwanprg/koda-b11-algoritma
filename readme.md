@@ -64,7 +64,7 @@ p --tidak-->o --> s2
 ```sh
 DECLARE Angka : INTEGER
     INPUT Angka
-    IF (Angka MOD 2) = 0 THEN
+    IF Angka MOD 2 = 0 THEN
         OUTPUT "Angka adalah genap"
     ELSE
         OUTPUT "Angka adalah ganjil"
@@ -122,7 +122,7 @@ DECLARE keliling : REAL
 DECLARE PHI : REAL
 
     INPUT r
-    IF r MOD 2 = 0 THEN
+    IF r MOD 7 = 0 THEN
         PHI <- 3.14
     ELSE
         PHI <- 22 / 7
