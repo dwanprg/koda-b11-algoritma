@@ -24,9 +24,10 @@
 
 1. mulai
 2. inputkan nilai jari jari lingkaran
-3. tentukan ingin menggunakan 22/7 atau 3.14 untuk pi
-4. hitung luas dengan rumus pi * r * r
-5. hitung keliling dengan rumus 2 * pi * r
-6. tampilkan hasil dari perhitungan luas
-7. tampilkan hasil dari perhitungan keliling
-8. selesai
+3. jika nilai jari jari kelipatan 7 maka gunakan 22 per 7 untuk nilai pi
+4. jika tidak maka gunakan 3.14 untuk nilai pi
+5. hitung luas dengan rumus pi dikali jari jari dikali jari jari
+6. hitung keliling dengan rumus 2 dikali pi dikali jari jari
+7. tampilkan hasil dari perhitungan luas
+8. tampilkan hasil dari perhitungan keliling
+9. selesai
