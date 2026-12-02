@@ -139,9 +139,9 @@ DECLARE phi : REAL
 
     INPUT r
     IF r MOD 7 = 0 THEN
-        phi <- 3.14
-    ELSE
         phi <- 22 / 7
+    ELSE
+        phi <- 3.14
     ENDIF
         luas <- phi * r * r
         keliling <- 2 * phi * r
